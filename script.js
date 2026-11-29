@@ -2,9 +2,9 @@
 const products = [
     { id: 1, name: "white and pink dior", price: 30000, displayPrice: "₦30,000", img: "images/white and pink dior.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
     { id: 2, name: "yellow hibiscus", price: 30000, displayPrice: "₦30,000", img: "images/yellow hibiscus.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
-    { id: 3, name: "blue net print", price: 30000, displayPrice: "₦30,000", img: "images/blue net print.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
-    { id: 4, name: "Computer stick print", price: 30000, displayPrice: "₦30,000", img: "images/Computer stick print.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
-    { id: 5, name: "Dark blue, white hibiscus", price: 30000, displayPrice: "₦30,000", img: "images/Dark blue, white hibiscus.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
+   // { id: 3, name: "blue net print", price: 30000, displayPrice: "₦30,000", img: "images/blue net print.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
+   // { id: 4, name: "Computer stick print", price: 30000, displayPrice: "₦30,000", img: "images/Computer stick print.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
+   // { id: 5, name: "Dark blue, white hibiscus", price: 30000, displayPrice: "₦30,000", img: "images/Dark blue, white hibiscus.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
     { id: 6, name: "branches on snow", price: 30000, displayPrice: "₦30,000", img: "images/branches on snow.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
     { id: 7, name: "C-print on Ash", price: 30000, displayPrice: "₦30,000", img: "images/C-print on Ash.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
     { id: 8, name: "camouflage salvage", price: 30000, displayPrice: "₦30,000", img: "images/camouflage salvage.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
