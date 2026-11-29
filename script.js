@@ -12,7 +12,7 @@ const products = [
     { id: 10, name: "classy Gucci", price: 30000, displayPrice: "₦30,000", img: "images/classy Gucci.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
     { id: 11, name: "coffe chanel", price: 30000, displayPrice: "₦30,000", img: "images/coffe chanel.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
     { id: 12, name: "computer leaves", price: 30000, displayPrice: "₦30,000", img: "images/computer leaves.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
-    { id: 13, name: "dark blue with box", price: 30000, displayPrice: "₦30,000", img: "images/dark blue with box.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
+   // { id: 13, name: "dark blue with box", price: 30000, displayPrice: "₦30,000", img: "images/dark blue with box.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
     { id: 14, name: "darkblue addidas", price: 30000, displayPrice: "₦30,000", img: "images/darkblue addidas.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
     { id: 15, name: "green-sea", price: 30000, displayPrice: "₦30,000", img: "images/green-sea.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
     { id: 16, name: "lemon Givenchy", price: 30000, displayPrice: "₦30,000", img: "images/lemon Givenchy.jpg", desc: "Ultra-soft 100% mulberry silk for the ultimate sleep experience" },
