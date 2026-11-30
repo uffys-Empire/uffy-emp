@@ -111,7 +111,7 @@ body {
 .hero {
     height: 100vh;
     background-image: linear-gradient(rgba(94, 53, 177, 0.65), rgba(26, 26, 46, 0.75)),
-        url("images/hero section.jpg");
+        url("images/Christmas.jpg");
     background-size: cover;
     background-position: center;
     display: flex;
